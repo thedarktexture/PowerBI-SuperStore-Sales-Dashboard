@@ -251,13 +251,13 @@ PowerBI-SuperStore-Sales-Dashboard
 Ashish
 
 LinkedIn:
-(Add your LinkedIn)
+(https://www.linkedin.com/in/tecashish/)
 
 GitHub:
-(Add your GitHub)
+(https://github.com/thedarktexture)
 
 Email:
-(Add your Email)
+(tecashias@gmail.com)
 
 ---
 
