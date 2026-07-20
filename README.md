@@ -208,19 +208,26 @@ PowerBI-SuperStore-Sales-Dashboard
 
 # 📷 Dashboard Preview
 
-(Add screenshots here)
+## Dashboard Overview
 
-Dashboard Overview
-
-Profitability Analysis
-
-Customer Analytics
-
-Product Analysis
-
-Sales Forecast
+![Dashboard](Dashboard.png)
 
 ---
+
+## Profitability Analysis
+
+![Profitability](Profitability.png)
+
+---
+
+## Customer Analytics
+
+![Customer Analytics](CustomerAnalytics.png)
+
+---
+## Sales Forecast
+
+![Sales Forecast](SalesForecast.png)
 
 # 📌 Skills Demonstrated
 
