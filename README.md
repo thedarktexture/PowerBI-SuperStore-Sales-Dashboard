@@ -21,6 +21,31 @@ It enables decision-makers to:
 
 ---
 
+# 📷 Dashboard Preview
+
+## Dashboard Overview
+
+![Dashboard](Dashboard.png)
+
+---
+
+## Profitability Analysis
+
+![Profitability](Profitability.png)
+
+---
+
+## Customer Analytics
+
+![Customer Analytics](CustomerAnalytics.png)
+
+---
+## Sales Forecast
+
+![Sales Forecast](SalesForecast.png)
+
+---
+
 # 📌 Dashboard Pages
 
 ## 1️⃣ Dashboard
@@ -205,29 +230,6 @@ PowerBI-SuperStore-Sales-Dashboard
 ├── README.md
 
 ---
-
-# 📷 Dashboard Preview
-
-## Dashboard Overview
-
-![Dashboard](Dashboard.png)
-
----
-
-## Profitability Analysis
-
-![Profitability](Profitability.png)
-
----
-
-## Customer Analytics
-
-![Customer Analytics](CustomerAnalytics.png)
-
----
-## Sales Forecast
-
-![Sales Forecast](SalesForecast.png)
 
 # 📌 Skills Demonstrated
 
